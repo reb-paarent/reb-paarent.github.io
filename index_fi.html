@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <title>Rebecca Päärent</title>
+  </head>
+
+  <body class="resume-page">
+    <!--Navigation Bar-->
+    <nav>
+      <!--Language Options-->
+      <div class="language_options">
+        <!--Non-functional because the page is already in English-->
+        <p class="english_button">English</p>
+        <p>|</p>
+        <!--Switches language to Finnish-->
+        <a href="index_fi.html" class="finnish_button">Suomi</a>
+      </div>
+
+      <!--
+      Navigation Menu
+      Basic code taken from https://www.w3schools.com/howto/howto_js_dropdown.asp
+        -->
+      <div class="menu">
+        <button onclick="menu()" class="menu-button" aria-label="Menu">
+          <img src="images/menu-button.png" alt="" />
+        </button>
+        <div id="menu-items" class="menu-items">
+          <a href="index_fi.html">CV</a>
+          <a href="projects_fi.html">Projects</a>
+        </div>
+      </div>
+    </nav>
+
+    <!--Code to open and close dropdown menu-->
+    <script src="menu.js"></script>
+
+    <div class="homepage-layout">
+      <!--Biography-->
+      <section class="biography">
+        <div class="biography-content">
+          <img src="images/cv_photo.jpg" alt="Profile Picture" />
+          <h1>Rebecca Päärent</h1>
+          <h3>
+            I am an aspiring full-stack software developer studying at
+            <a href="https://www.haaga-helia.fi/en"
+              >Haaga-Helia University of Applied Sciences</a
+            >
+            in Helsinki.
+          </h3>
+          <h3>I am a career changer, and I also have experience working in education, office administration, and customer service.</h3>
+          <br />
+          <div class="biography-actions">
+            <div class="biography-social-links">
+              <a class="github" href="https://github.com/reb-paarent">
+                <img src="images/github_logo.png" alt="GitHub Profile" />
+              </a>
+              <a
+                class="linkedin"
+                href="https://www.linkedin.com/in/rebecca-p%C3%A4%C3%A4rent/"
+              >
+                <img src="images/linkedin_logo.jpg" alt="LinkedIn Profile" />
+              </a>
+            </div>
+            <br />
+            <a
+              class="cv-download-button"
+              href="Paarent%20CV.pdf"
+              download="Paarent CV.pdf"
+            >
+              Download CV (PDF)
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <main class="homepage-content">
+        <!--Major Courses-->
+        <section class="courses">
+          <table>
+            <tr>
+              <th>Major Courses</th>
+              <th>Class Projects</th>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://opinto-opas.haaga-helia.fi/course/SOF005AS3AE?lang=en"
+                  >Software Development Project 1</a
+                >
+              </td>
+              <td>
+                <a href="projects.html#quizzer"
+                  >Quizzer: Full-Stack Quiz Application</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://opinto-opas.haaga-helia.fi/course/SOF004AS3AE?lang=en"
+                  >Front End Programming</a
+                >
+              </td>
+              <td>
+                <a href="projects.html#personal_trainer"
+                  >Personal Trainer: Front End Application for Managing
+                  Customers and Appointments</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <a
+                  href="https://opinto-opas.haaga-helia.fi/course/SOF003AS3AE?lang=en"
+                  >Back End Programming</a
+                >
+              </td>
+              <td>
+                <a href="projects.html#movie_library"
+                  >Movie Library: Back End Movie Manager Application</a
+                >
+              </td>
+            </tr>
+          </table>
+          <a href="projects.html">See All Projects</a>
+        </section>
+
+        <!--Other Courses-->
+        <section class="other_courses">
+          <h2>Other Courses</h2>
+          <p></p>
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/SOF013AS3AE?lang=en"
+            >Database Developer</a
+          >
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/ICI003AS2AE?lang=en"
+            >Linux Servers</a
+          >
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/ANA001AS2AE?lang=en"
+            >Data Analytics with Python</a
+          >
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/ICB018AS2AE?lang=en"
+            >Applied Data Modelling</a
+          >
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/ANA001AS3AE?lang=en"
+            >Excel and BI</a
+          >
+          <a
+            href="https://opinto-opas.haaga-helia.fi/course/ANA002AS2AE?lang=en"
+            >Advanced Excel</a
+          >
+        </section>
+
+        <!--Languages-->
+        <section class="languages">
+          <h2>Languages</h2>
+          <p>English: Native</p>
+          <p>Finnish: Early Intermediate</p>
+          <br />
+          <p>
+            I am actively working on improving my Finnish skills. I currently
+            can have short conversations about common topics as well as read and
+            write basic texts.
+          </p>
+        </section>
+
+        <!--Hobbies-->
+        <section class="hobbies">
+          <h2>Hobbies</h2>
+          <p>
+            I have loved science fiction and horror media my whole life, and
+            when I'm not watching movies, reading books, or playing video games,
+            I am usually playing board games with friends and family. I also
+            love taking care of my adorable but mischievous cat, Tabitha.
+          </p>
+          <img src="images/cat.jpeg" alt="My Cat" />
+        </section>
+      </main>
+    </div>
+
+    <footer>
+        <a href="https://github.com/reb-paarent/reb-paarent.github.io">See the Source Code for this Website</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="css/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" />
+    <title>Rebecca Päärent</title>
+  </head>
+
+  <body>
+    <!--Navigation Bar-->
+    <nav>
+      <!--Language Options-->
+      <!--
+      <div class="language_options">
+        <?!--Non-functional because the page is already in English--?>
+        <p class="english_button">English</p>
+        <p>|</p>
+        <?!--Switches language to Finnish--?>
+        <a href="index_fi.html" class="finnish_button">Suomi</a>
+      </div>
+        -->
+
+      <!--
+        Navigation Menu
+        Code taken from https://www.w3schools.com/howto/howto_js_dropdown.asp
+        -->
+      <div class="menu">
+        <button onclick="menu()" class="menu-button" aria-label="Menu">
+          <img src="images/menu-button.png" alt="" />
+        </button>
+        <div id="menu-items" class="menu-items">
+          <a href="index.html">CV</a>
+          <a href="projects.html">Projects</a>
+        </div>
+      </div>
+    </nav>
+
+    <script src="menu.js"></script>
+
+    <div class="project_page_layout">
+
+      <!--Personal Projects-->
+      <!--
+      <section class="personal_projects" id="personal_projects">
+        <h1>Personal Projects</h1>
+        <div></div>
+      </section>
+      -->
+
+      <!--Student Projects-->
+      <section class="student_projects" id="student_projects">
+        <h1>Student Projects</h1>
+        <div class="quizzer" id="quizzer">
+          <h2>Quizzer</h2>
+          <h4>
+            Quizzer is a quiz application with a teacher dashboard for teachers to create and manage quizzes
+            and a student dashboard for students to take quizzes and view their results. Teachers can publish or unpublish quizzes.
+            Quizzes can be assigned to categories and sorted by category. Students can also rate quizzes, see others' ratings, 
+            and see the average rating for each quiz. The application was created in a Scrum team for the Software Development 
+            Project 1 course at Haaga-Helia University of Applied Sciences.
+        </h4>
+          </p>
+          <a href="https://quizzer-47kc.onrender.com/">Student Dashboard</a>
+          <a href="https://quizzer-git-quizzer001.2.rahtiapp.fi/">Teacher Dashboard</a>
+          <h2>Technologies Used</h2>
+          <ul>
+            <li>React and Node.js</li>
+            <li>Spring Boot</li>
+            <li>ThymeLeaf</li>
+            <li>PostgreSQL</li>
+          </ul>
+          <a href="https://github.com/the-one-team-1/Quizzer">See the Source Code</a>
+        </div>
+      </section>
+
+      <section>
+        <div class="personal_trainer" id="personal_trainer">
+          <a href="https://reb-paarent.github.io/Personal-Trainer/"
+            >Personal Trainer</a
+          >
+          <h4>
+            The personal trainer application allows a personal trainer to manage client data,
+            schedule training sessions, and track data about their work. The application uses a pre-existing back end
+            with customer and training data. This project was created for the Front End Programming course at 
+            Haaga-Helia University of Applied Sciences.
+          </h4>
+          <h3>Technologies Used</h3>
+          <ul>
+            <li>React and Node.js</li>
+            <li>Material UI Libraries</li>
+          </ul>
+          <a href="https://github.com/reb-paarent/Personal-Trainer">See the Source Code</a>
+        </div>
+      </section>
+
+      <section>
+        <div class="movie_library" id="movie_library">
+          <a href="http://softala.haaga-helia.fi:7077/"
+            >Movie Library</a
+          >
+          <h4>
+            Movie Library is a simple movie database application that allows users to create watchlists, organize their movie
+            watch history, and sort movies by genre. The application was created for the Back End Programming course at 
+            Haaga-Helia University of Applied Sciences.
+          </h4>
+          <h3>Technologies Used</h3>
+          <ul>
+            <li>Spring Boot</li>
+            <li>ThymeLeaf</li>
+            <li>MySQL</li>
+          </ul>
+          <a href="https://github.com/reb-paarent/Movie-Library">See the Source Code</a>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <a href="https://github.com/reb-paarent/reb-paarent.github.io"
+        >See the Source Code for this Website</a
+      >
+    </footer>
+  </body>
+</html>
