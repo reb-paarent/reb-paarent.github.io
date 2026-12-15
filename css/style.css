@@ -38,6 +38,11 @@ nav a {
   color: #f3e2e9;
 }
 
+.language_options a:hover,
+.language_options a:focus-visible {
+  color: #a6959c;
+}
+
 /* Basic styling for menu taken from https://www.w3schools.com/howto/howto_js_dropdown.asp */
 
 .menu-button {
